@@ -1,0 +1,36 @@
+{
+  "macbook_preferences": {
+    "model": "pro",
+    "chip": "m5",
+    "screen_size": "14",
+    "ram": "16",
+    "storage": "512",
+    "color": "any"
+  },
+  "available_options": {
+    "model": ["air", "pro"],
+    "chip": ["m5", "m5_pro", "m5_max"],
+    "screen_size": ["13", "14", "15", "16"],
+    "ram": ["8", "16", "24", "32", "64", "128"],
+    "storage": ["256", "512", "1024", "2048", "4096", "8192"],
+    "color": ["any", "silver", "space_gray", "midnight", "starlight", "space_black"]
+  },
+  "sites_to_scrape": [
+    "apple",
+    "apple_education",
+    "bestbuy",
+    "costco",
+    "amazon",
+    "bhphoto",
+    "adorama",
+    "microcenter"
+  ],
+  "email_settings": {
+    "enabled": true,
+    "recipient": "",
+    "notify_on_price_drop": true,
+    "notify_on_new_deal": true,
+    "price_drop_threshold_percent": 5
+  },
+  "price_history": []
+}
